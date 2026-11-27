@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+# I.m Lucky Singh #
+## I am currently studying at DAVV Indore
+***I'm pursuing 5 years integrated MCA programs at IIPS***
+*I'm from Bihar*
+- currently I'm learning C programming
+- I know basics of HTML 
 <!--
 **luckyyy-1809/luckyyy-1809** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
