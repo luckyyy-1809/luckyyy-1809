@@ -5,14 +5,24 @@
 
 *🚀 About Me*
 -🎓 Pursuing a 5-Year Integrated MCA at DAVV IIPS, Indore
+
 -📚 Completed my higher secondary education in Bihar
+
 -📊 Scored 78.4% in Class 12
+
 -💻 Currently learning C programming and developing my problem-solving skills
+
 -🐍 Exploring Python and learning its fundamentals
+
 -🌐 Have basic knowledge of HTML
+
 -🌱 Currently focused on strengthening my programming fundamentals
+
 -🎯 Interested in Software Engineering, App Development, AI, and Data Science
+
 -🔨 Looking forward to building my first projects and growing as a developer
+
+
 -🛠️ Currently Learning
 *Technology	Level*
 -C	🌱 Beginner
